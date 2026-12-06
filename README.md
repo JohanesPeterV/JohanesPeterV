@@ -55,6 +55,23 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ---
 
+## 🌍 Open Source
+
+Fix bugs found in daily use and send them upstream with tests.
+
+- **[nvm](https://github.com/nvm-sh/nvm/pull/4020)**: `nvm unalias` reports when removing an alias fails
+- **[T3 Code](https://github.com/pingdotgg/t3code/pull/47366)**: browser downloads no longer go missing, and settling a delegated task [opens the next thread](https://github.com/pingdotgg/t3code/pull/46745)
+- **[Mongoose](https://github.com/Automattic/mongoose/pull/16792)**: UUID paths respect a custom `checkRequired()`
+- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pull/2475)**: the input prompt no longer submits a default the user erased
+- **[Konva](https://github.com/konvajs/konva/pull/2094)**: Transformer follows an image's size once it loads
+- **[Knip](https://github.com/webpro-nl/knip/pull/2501)**: reads `recursive`, `extension` and `ignore` from the Mocha config
+- **[BlockNote](https://github.com/TypeCellOS/BlockNote/pull/3472)**: Markdown export escapes leading block markers, and parsing [keeps intraword underscores](https://github.com/TypeCellOS/BlockNote/pull/3463)
+- Also: [tailwind-merge](https://github.com/dcastil/tailwind-merge/pull/785), [react-hook-form/resolvers](https://github.com/react-hook-form/resolvers/pull/910), [convex-helpers](https://github.com/convex/convex-helpers/pull/1093), [wacli](https://github.com/openclaw/wacli/pull/605)
+
+[All merged PRs →](https://github.com/search?q=author%3AJohanesPeterV+is%3Apr+is%3Amerged+-user%3AJohanesPeterV&type=pullrequests)
+
+---
+
 ## 💼 Experience
 
 | Role | Company | Period |
