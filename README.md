@@ -52,23 +52,8 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 - 🧱 **Shared frontend architecture:** Unified UI across Next.js and Vite applications
   at TableLink and documented **19 components in Storybook**. Supported **12 engineers**
   through reviews, releases and developer tooling.
-
----
-
-## 🌍 Open Source
-
-Fix bugs found in daily use and send them upstream with tests.
-
-- **[nvm](https://github.com/nvm-sh/nvm/pull/4020)**: `nvm unalias` reports when removing an alias fails
-- **[T3 Code](https://github.com/pingdotgg/t3code/pull/47366)**: browser downloads no longer go missing, and settling a delegated task [opens the next thread](https://github.com/pingdotgg/t3code/pull/46745)
-- **[Mongoose](https://github.com/Automattic/mongoose/pull/16792)**: UUID paths respect a custom `checkRequired()`
-- **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pull/2475)**: the input prompt no longer submits a default the user erased
-- **[Konva](https://github.com/konvajs/konva/pull/2094)**: Transformer follows an image's size once it loads
-- **[Knip](https://github.com/webpro-nl/knip/pull/2501)**: reads `recursive`, `extension` and `ignore` from the Mocha config
-- **[BlockNote](https://github.com/TypeCellOS/BlockNote/pull/3472)**: Markdown export escapes leading block markers, and parsing [keeps intraword underscores](https://github.com/TypeCellOS/BlockNote/pull/3463)
-- Also: [tailwind-merge](https://github.com/dcastil/tailwind-merge/pull/785), [react-hook-form/resolvers](https://github.com/react-hook-form/resolvers/pull/910), [convex-helpers](https://github.com/convex/convex-helpers/pull/1093), [wacli](https://github.com/openclaw/wacli/pull/605)
-
-[All merged PRs →](https://github.com/search?q=author%3AJohanesPeterV+is%3Apr+is%3Amerged+-user%3AJohanesPeterV&type=pullrequests)
+- 🌍 **Upstream:** Fix bugs in open-source tools at the source, with reproductions and
+  tests. See below.
 
 ---
 
@@ -80,6 +65,33 @@ Fix bugs found in daily use and send them upstream with tests.
 | Senior Software Engineer | [TableLink](https://table.link) | Feb – Sep 2025 |
 | Software Engineer | [Farmio](https://farmio.io) | Nov 2023 – Nov 2024 |
 | Database Administrator · Developer Intern · Teaching Assistant | [BINUS University](https://binus.ac.id) | Aug 2020 – Feb 2024 |
+
+---
+
+## 🌍 Open Source Highlights
+
+17 contributions across 15 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+and Inquirer.js. Newest first.
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| <img src="assets/icons/js-yaml.png" width="20" height="20" alt="">&nbsp; [js-yaml #815](https://github.com/nodeca/js-yaml/issues/815) | Since js-yaml 5, `dump()` with sorted keys could write an alias before its anchor, so js-yaml couldn't load its own output. The maintainer fixed it after the report. | ✅ Reported · [Fixed upstream](https://github.com/nodeca/js-yaml/commit/01abfe7809762de78060bae74d9de84352280fb8) |
+| <img src="assets/icons/inquirer.png" width="20" height="20" alt="">&nbsp; [Inquirer.js #2475](https://github.com/SBoudrias/Inquirer.js/pull/2475) | With an editable default, erasing it and pressing Enter still submitted the default and skipped the required check. An erased default now submits empty. | ✅ Fix merged |
+| <img src="assets/icons/nvm.png" width="20" height="20" alt="">&nbsp; [nvm #4020](https://github.com/nvm-sh/nvm/pull/4020) | `nvm unalias` printed "Deleted alias" and exited 0 even when the delete failed, so scripts carried on with the old alias. It now reports the failure and exits 1. | ✅ Fix merged |
+| <img src="assets/icons/react-hook-form.png" width="20" height="20" alt="">&nbsp; [React Hook Form resolvers #910](https://github.com/react-hook-form/resolvers/pull/910) | With native validation on, nested fields such as `address.city` never showed their error in the browser. They now get their messages like top-level fields. | ✅ Fix merged |
+| <img src="assets/icons/openclaw.png" width="20" height="20" alt="">&nbsp; [wacli #605](https://github.com/openclaw/wacli/pull/605) | wacli, a WhatsApp command-line client, could list pinned chats below newer ones. Pinned chats now stay at the top. | ✅ Fix merged |
+| <img src="assets/icons/mongoose.png" width="20" height="20" alt="">&nbsp; [Mongoose #16792](https://github.com/Automattic/mongoose/pull/16792) | A custom `checkRequired()` for UUID paths was ignored, so `required` kept using the built-in check. UUID paths now use the override, like String, Number and ObjectId. | ✅ Fix merged |
+| <img src="assets/icons/konva.png" width="20" height="20" alt="">&nbsp; [Konva #2094](https://github.com/konvajs/konva/pull/2094) | Selecting an image that was still loading left the Transformer as a 0×0 handle at its corner. It now follows the image's size once it loads. | ✅ Fix merged |
+| <img src="assets/icons/blocknote.png" width="20" height="20" alt="">&nbsp; [BlockNote #3472](https://github.com/TypeCellOS/BlockNote/pull/3472) | Paragraphs starting with text like `>10%` or `2024.` came back from Markdown as quotes or numbered lists. Export now escapes those markers, so the paragraph reads back the same. | ✅ Fix merged |
+| <img src="assets/icons/playwright.svg" width="20" height="20" alt="">&nbsp; [Playwright #44506](https://github.com/microsoft/playwright/issues/44506) | Since 1.61, a page closing while `exposeBinding()` ran could crash the whole Node process. Maintainers fixed it after the report. | ✅ Reported · [Fixed upstream](https://github.com/microsoft/playwright/pull/44539) |
+| <img src="assets/icons/sentry.png" width="20" height="20" alt="">&nbsp; [Sentry JS #27128](https://github.com/getsentry/sentry-javascript/issues/27128) | With Sentry's MCP feedback tool on, an aborted `fetch` in a tool surfaced as a "Cannot set property message" crash instead of the abort error. Maintainers fixed it after the report. | ✅ Reported · [Fixed upstream](https://github.com/getsentry/sentry-javascript/pull/27132) |
+| <img src="assets/icons/xlsxwriter.png" width="20" height="20" alt="">&nbsp; [XlsxWriter #1237](https://github.com/jmcnamara/XlsxWriter/issues/1237) | On a sheet named like `O'Brien Sales`, `define_name()` skipped the name, so formulas using it showed `#NAME?`. The maintainer fixed it on main after the report. | ✅ Reported · [Fixed upstream](https://github.com/jmcnamara/XlsxWriter/commit/088dc36e7577266ad5523a8fe6860919f170cdb3) |
+| <img src="assets/icons/blocknote.png" width="20" height="20" alt="">&nbsp; [BlockNote #3463](https://github.com/TypeCellOS/BlockNote/pull/3463) | Importing Markdown such as `_order_id` dropped the underscores and turned part of the name italic. Underscores inside words now stay as written. | ✅ Fix merged |
+| <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2501](https://github.com/webpro-nl/knip/pull/2501) | Knip reported Mocha tests in subfolders as unused files when the Mocha config set `recursive`. It now reads `recursive`, `extension` and `ignore` from that config. | ✅ Fix merged |
+| <img src="assets/icons/tailwind-merge.svg" width="20" height="20" alt="">&nbsp; [tailwind-merge #785](https://github.com/dcastil/tailwind-merge/pull/785) | `twMerge` kept `inline-*` and `block-*` classes next to a later `size-*` or `sr-only`, though those set the same width and height. They now override them. | ✅ Fix merged |
+| <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1093](https://github.com/convex/convex-helpers/pull/1093) | `ts-api-spec` and `open-api-spec` wrote broken specs when a string literal held a quote, backslash or newline. Literals are now escaped. | ✅ Fix merged |
+| <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #47365](https://github.com/pingdotgg/t3code/issues/47365) + [#47366](https://github.com/pingdotgg/t3code/pull/47366) | A file downloaded in T3 Code's desktop browser could go missing from Downloads. Cleanup now waits until the copy to Downloads finishes. | ✅ Reported & fix merged |
+| <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #46745](https://github.com/pingdotgg/t3code/pull/46745) | Settling a delegated task you had open landed on an empty new thread. It now opens the next thread in the sidebar, like settling any other thread. | ✅ Fix merged |
 
 ---
 
