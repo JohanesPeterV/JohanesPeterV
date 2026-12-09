@@ -70,11 +70,13 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-17 contributions across 15 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+19 contributions across 16 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1097](https://github.com/convex/convex-helpers/pull/1097) | `stream()` crashed on an index over a nested field such as `schedule.due` when a row had no `schedule`. Those rows now come back in the same order as Convex's own indexed query. | ✅ Fix merged |
+| <img src="assets/icons/pflag.png" width="20" height="20" alt="">&nbsp; [pflag #562](https://github.com/spf13/pflag/issues/562) | A change on main made a count flag like `-v` take the next word as its value, so `tool -v lsf notes.txt` failed. The maintainer reverted it after the report. | ✅ Reported · [Fixed upstream](https://github.com/spf13/pflag/pull/564) |
 | <img src="assets/icons/js-yaml.png" width="20" height="20" alt="">&nbsp; [js-yaml #815](https://github.com/nodeca/js-yaml/issues/815) | Since js-yaml 5, `dump()` with sorted keys could write an alias before its anchor, so js-yaml couldn't load its own output. The maintainer fixed it after the report. | ✅ Reported · [Fixed upstream](https://github.com/nodeca/js-yaml/commit/01abfe7809762de78060bae74d9de84352280fb8) |
 | <img src="assets/icons/inquirer.png" width="20" height="20" alt="">&nbsp; [Inquirer.js #2475](https://github.com/SBoudrias/Inquirer.js/pull/2475) | With an editable default, erasing it and pressing Enter still submitted the default and skipped the required check. An erased default now submits empty. | ✅ Fix merged |
 | <img src="assets/icons/nvm.png" width="20" height="20" alt="">&nbsp; [nvm #4020](https://github.com/nvm-sh/nvm/pull/4020) | `nvm unalias` printed "Deleted alias" and exited 0 even when the delete failed, so scripts carried on with the old alias. It now reports the failure and exits 1. | ✅ Fix merged |
