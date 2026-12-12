@@ -70,11 +70,12 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-20 contributions across 17 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+21 contributions across 18 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/sentry.png" width="20" height="20" alt="">&nbsp; [Sentry #133004](https://github.com/getsentry/sentry/issues/133004) + [#133006](https://github.com/getsentry/sentry/pull/133006) | When an error message started with a blank line, the issue title showed only the error type. Sentry now includes the first line with text. | ✅ Reported & fix merged |
 | <img src="assets/icons/tortoise.png" width="20" height="20" alt="">&nbsp; [Tortoise ORM #2440](https://github.com/tortoise/tortoise-orm/pull/2440) | `Model.last()` ignored the model's `Meta.ordering` and returned the row with the highest primary key. It now returns the last row in the model's own order. | ✅ Fix merged |
 | <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1097](https://github.com/convex/convex-helpers/pull/1097) | `stream()` crashed on an index over a nested field such as `schedule.due` when a row had no `schedule`. Those rows now come back in the same order as Convex's own indexed query. | ✅ Fix merged |
 | <img src="assets/icons/pflag.png" width="20" height="20" alt="">&nbsp; [pflag #562](https://github.com/spf13/pflag/issues/562) | A change on main made a count flag like `-v` take the next word as its value, so `tool -v lsf notes.txt` failed. The maintainer reverted it after the report. | ✅ Reported · [Fixed upstream](https://github.com/spf13/pflag/pull/564) |
