@@ -70,11 +70,12 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-21 contributions across 18 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+22 contributions across 18 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/react-hook-form.png" width="20" height="20" alt="">&nbsp; [React Hook Form resolvers #915](https://github.com/react-hook-form/resolvers/pull/915) | Yup rejected a blank field like `contacts.0.email`, but the browser still marked it as valid. With native validation on, the browser now shows Yup’s error on that field. | ✅ Fix merged |
 | <img src="assets/icons/sentry.png" width="20" height="20" alt="">&nbsp; [Sentry #133004](https://github.com/getsentry/sentry/issues/133004) + [#133006](https://github.com/getsentry/sentry/pull/133006) | When an error message started with a blank line, the issue title showed only the error type. Sentry now includes the first line with text. | ✅ Reported & fix merged |
 | <img src="assets/icons/tortoise.png" width="20" height="20" alt="">&nbsp; [Tortoise ORM #2440](https://github.com/tortoise/tortoise-orm/pull/2440) | `Model.last()` ignored the model's `Meta.ordering` and returned the row with the highest primary key. It now returns the last row in the model's own order. | ✅ Fix merged |
 | <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1097](https://github.com/convex/convex-helpers/pull/1097) | `stream()` crashed on an index over a nested field such as `schedule.due` when a row had no `schedule`. Those rows now come back in the same order as Convex's own indexed query. | ✅ Fix merged |
