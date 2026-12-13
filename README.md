@@ -3,61 +3,51 @@
 # Johanes Peter Vincentius
 
 <p>
-  <strong>Lead Software Engineer at <a href="https://smilie.io">Smilie</a></strong><br>
-  Build web products and the tools behind them, from the first idea to everyday use.
+  <strong>Lead Software Engineer at <a href="https://smilie.io">Smilie</a> · Creator of <a href="https://knots.work">Knots</a></strong>
 </p>
 
 <p>
-  <a href="https://johanespetervincentius.my.id">Website</a> ·
+  <a href="https://www.johanespeter.com">Website</a> ·
   <a href="https://www.linkedin.com/in/johanes-vincentius-714b311a4">LinkedIn</a> ·
   <a href="https://www.instagram.com/johanespeterv">Instagram</a> ·
-  <a href="https://johanespetervincentius.my.id/cv">CV</a>
+  <a href="https://www.johanespeter.com/cv">CV</a>
 </p>
 
 </div>
 
 ---
 
-## 👋 About
+At Farmio, I used GPT-3.5 to turn WhatsApp messages into food orders. Now my teammates can get a bug fixed by sending a screenshot in the same app.
 
-Lead engineering at Smilie across commerce, corporate gifting and rewards, from
-product scope and architecture to production delivery. Connect customer purchases
-and redemptions with the systems behind pricing, payments, stock, fulfilment and
-reconciliation.
+I built **Iris Central** to make that work. Iris reads the conversation, finds past decisions about the feature and briefs a coding agent. Before reporting back in the chat, Iris checks that the agent reproduced the bug and verified the fix on the same screen.
 
-Build across backend workflows, shared frontend architecture and product interaction.
-Beyond Smilie, develop Knots with Next.js, Convex and Electron, maintain Pomodoro
-Planter, and create interactive 3D experiences with Three.js and React Three Fiber.
+## What I build
 
----
+### [Smilie](https://smilie.io) · Corporate gifting and merchandise
 
-## 🧩 Engineering Highlights
+I lead the team building Smilie’s storefront and the software our staff use to quote orders, buy stock, book couriers and reconcile payments. By September 2026, the platform had **230+ company accounts** and **9,000+ delivery order records**.
 
-- 🧾 **Payment consistency:** Unify **three payment paths** at Smilie—Stripe webhooks,
-  checkout returns and reconciliation—behind one settlement implementation, using
-  conditional state transitions to handle duplicate callbacks and recover missed confirmations.
-- 🔁 **Durable background work:** Build Xero invoice retries that reclaim interrupted
-  work and reject stale worker results, preserving the initiating user across
-  background execution.
-- ⚡ **Frontend performance:** Cut **three storefront font files by 42.6%**
-  (**125.4 kB → 72.0 kB**) by converting OTF assets to WOFF2.
-- 🧪 **CI architecture:** Parallelise verification across **four CI lanes**, cache
-  database test results by their dependencies, and reuse application builds for
-  browser tests.
-- 📦 **Inventory correctness:** Validate supplier stock snapshots under database
-  locks, require complete variant coverage, and reject stale or mismatched updates
-  before they overwrite availability.
-- 🤖 **AI automation:** Generate catalogue copy from supplier specifications, validate
-  structured model responses, and cache completed products so reruns reuse existing output.
-- 🧱 **Shared frontend architecture:** Unified UI across Next.js and Vite applications
-  at TableLink and documented **19 components in Storybook**. Supported **12 engineers**
-  through reviews, releases and developer tooling.
-- 🌍 **Upstream:** Fix bugs in open-source tools at the source, with reproductions and
-  tests. See below.
+When a client approves a quote, our software places their original logo on each product mockup at the agreed print size. An AI agent checks the drafts and flags issues for staff to review before anything goes to the client.
+
+I unified payment confirmation across Stripe webhooks, checkout returns and scheduled reconciliation. A payment still counts once, even if the buyer closes the tab or Stripe sends the same event twice.
+
+### [Knots](https://knots.work) · A workspace for teams and AI agents
+
+I built the first version of Knots in a week. Teams can turn a chat message into a ticket, sketch an idea on a whiteboard and edit a working prototype live with an AI assistant through MCP.
+
+Assign a ticket to **PeterBot** and it starts a coding agent in an isolated copy of the project. The agent follows the project’s release rules, verifies the result and posts a link on the ticket. Reassign the ticket and the bot loses access.
+
+### Upstream Central · Open source
+
+I built **Upstream Central** to route GitHub reviews, failing checks and merge conflicts back to the agent that worked on the patch. Even weeks later, it can pick up in the same session with the original bug report and tests.
+
+It also keeps this page current. When [my React Hook Form fix](https://github.com/react-hook-form/react-hook-form/pull/14118) merged, Upstream Central [updated this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329).
 
 ---
 
 ## 💼 Experience
+
+At TableLink, I brought our Next.js and Vite apps onto one design system and supported **12 engineers** through reviews and releases. Earlier, at BINUS, I maintained the practicum database for **about 20,000 students per semester**.
 
 | Role | Company | Period |
 | --- | --- | --- |
@@ -111,11 +101,10 @@ and Inquirer.js. Newest first.
 
 ---
 
-## 🌱 Projects
+## 🌱 Other projects
 
-- **[Knots](https://knots.work)** — Bring tickets, chat, calls and whiteboards into one workspace, with GitHub integration and MCP access for AI assistants.
-- **[Pomodoro Planter](https://pomoplanter.com)** — Turn focus sessions into a growing garden, with saved progress and timers that stay in sync across devices.
-- **[Portfolio](https://johanespetervincentius.my.id)** — Present product work through interactive 3D scenes and animation built with Next.js, Three.js and React Three Fiber.
+- **[Pomodoro Planter](https://pomoplanter.com)** turns focus sessions into a growing garden, with saved progress and timers that stay in sync across devices.
+- **[Portfolio](https://www.johanespeter.com)** shows my work through interactive 3D scenes I built with Three.js and React Three Fiber.
 
 ---
 
