@@ -4,13 +4,13 @@ Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https:
 
 [Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
-Three of us built Smilie’s in-house ERP in six months. It runs the corporate gifting business from the first quote through to delivery.
+Led the development of Smilie’s storefront and in-house ERP. A single corporate gift order can involve several suppliers and hundreds of delivery addresses.
 
-You usually know you need 500 shirts long before you know how many should be medium. So when every size costs the same, the client can confirm the order first and send the sizes later.
+By September 2026, the platform had 230+ company accounts and over 9,000 delivery orders on record.
 
-At Farmio, we used GPT-3.5 to turn WhatsApp messages into food orders. These days, a screenshot in the team chat can get a bug fixed. Iris briefs a coding agent, checks the fix and replies on WhatsApp.
+A teammate can report a bug by sending a screenshot to Iris on WhatsApp. Iris asks a coding agent to reproduce it, checks the fix and replies in the same chat.
 
-The first version of Knots took a week. It’s where teams chat, sketch ideas and track work. You can assign a ticket to a coding agent the same way you’d assign it to a teammate.
+[Knots](https://knots.work) brings team discussions, sketches and tickets together. The first version took a week. Today you can assign a ticket to a coding agent the same way you’d assign it to a teammate.
 
 ## Open source
 
@@ -60,6 +60,7 @@ Upstream Central routes GitHub reviews back to the agent that worked on the patc
 | Database Administrator · Developer Intern · Teaching Assistant | [BINUS University](https://binus.ac.id) | Aug 2020 – Feb 2024 |
 
 - TableLink · Shared design system, code reviews and releases for 12 engineers.
+- Farmio · Turned WhatsApp messages into food orders with GPT-3.5.
 - BINUS · Database administration for practical classes serving about 20,000 students per semester.
 
 </details>
