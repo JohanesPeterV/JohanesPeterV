@@ -70,11 +70,12 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-24 contributions across 19 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+25 contributions across 19 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2593](https://github.com/webpro-nl/knip/pull/2593) | Knip flagged Capacitor packages and plugins as unused when the Android or iOS project was in a custom folder. It now checks the folders set in `android.path` and `ios.path`. | ✅ Fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #54659](https://github.com/pingdotgg/t3code/pull/54659) | Running `t3 project remove .` in a folder whose name ended in a space could remove the wrong project. The CLI now keeps trailing spaces when matching folder names. | ✅ Fix merged |
 | <img src="assets/icons/react-hook-form-core.png" width="20" height="20" alt="">&nbsp; [React Hook Form #14118](https://github.com/react-hook-form/react-hook-form/pull/14118) | After a reset with `keepValues`, the form still submitted a coupon code even after calling `unregister()`. Calling `unregister()` now removes all fields from the submission. | ✅ Fix merged |
 | <img src="assets/icons/react-hook-form.png" width="20" height="20" alt="">&nbsp; [React Hook Form resolvers #915](https://github.com/react-hook-form/resolvers/pull/915) | Yup rejected a blank field like `contacts.0.email`, but the browser still marked it as valid. With native validation on, the browser now shows Yup’s error on that field. | ✅ Fix merged |
