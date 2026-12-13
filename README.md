@@ -17,37 +17,37 @@
 
 ---
 
-At Farmio, I used GPT-3.5 to turn WhatsApp messages into food orders. Now my teammates can get a bug fixed by sending a screenshot in the same app.
+I build the software that runs a corporate gifting business and the AI tools my team uses to ship it.
 
-I built **Iris Central** to make that work. Iris reads the conversation, finds past decisions about the feature and briefs a coding agent. Before reporting back in the chat, Iris checks that the agent reproduced the bug and verified the fix on the same screen.
+## Engineering at Smilie
 
-## What I build
+I decide what to build with the people who sell, source and deliver gifts. I own the architecture and lead the engineering team from design through release.
 
-### [Smilie](https://smilie.io) · Corporate gifting and merchandise
+A single order can mean pricing custom merchandise, getting artwork approved, splitting purchases across suppliers and delivering gifts to hundreds of addresses. We built the storefront and the tools that carry that order through to courier booking and reconciliation in Xero.
 
-I lead the team building Smilie’s storefront and the software our staff use to quote orders, buy stock, book couriers and reconcile payments. By September 2026, the platform had **230+ company accounts** and **9,000+ delivery order records**.
+By September 2026, Smilie had **230+ company accounts** and **9,000+ delivery order records**. The platform recorded **4,500+ voucher activations** from January through September that year.
 
-When a client approves a quote, our software places their original logo on each product mockup at the agreed print size. An AI agent checks the drafts and flags issues for staff to review before anything goes to the client.
+A client’s logo has to stay exact. I built a workflow that places the original artwork on a product mockup at the agreed print size. An AI agent checks the draft and flags issues for staff to review before publication.
 
-I unified payment confirmation across Stripe webhooks, checkout returns and scheduled reconciliation. A payment still counts once, even if the buyer closes the tab or Stripe sends the same event twice.
+## How I put coding agents to work
 
-### [Knots](https://knots.work) · A workspace for teams and AI agents
+I built the first version of [Knots](https://knots.work), a workspace for teams and AI agents, in a week. Today teams can turn a chat into a ticket, sketch together on a whiteboard and edit a working prototype live through MCP.
 
-I built the first version of Knots in a week. Teams can turn a chat message into a ticket, sketch an idea on a whiteboard and edit a working prototype live with an AI assistant through MCP.
+I designed my agents around a simple rule. Bring the result back to the person who asked, wherever they asked.
 
-Assign a ticket to **PeterBot** and it starts a coding agent in an isolated copy of the project. The agent follows the project’s release rules, verifies the result and posts a link on the ticket. Reassign the ticket and the bot loses access.
+- **WhatsApp · Iris Central** turns a conversation and screenshots into a brief for a coding agent. Iris checks that the agent reproduced the bug and verified the fix before replying in the original chat.
+- **Knots · PeterBot** starts an agent in an isolated copy of the project when someone assigns it a ticket. The agent follows the project’s release rules and posts a link to the verified result. Reassigning the ticket revokes the bot’s access.
+- **GitHub · Upstream Central** routes reviews, failed checks and merge conflicts back to the session that produced the patch. Weeks later, the agent can still pick up with the original reproduction and tests.
 
-### Upstream Central · Open source
-
-I built **Upstream Central** to route GitHub reviews, failing checks and merge conflicts back to the agent that worked on the patch. Even weeks later, it can pick up in the same session with the original bug report and tests.
-
-It also keeps this page current. When [my React Hook Form fix](https://github.com/react-hook-form/react-hook-form/pull/14118) merged, Upstream Central [updated this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329).
+Upstream Central even maintains part of this page. Here’s [the fix I contributed to React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118) and [the commit that added it below](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after it merged.
 
 ---
 
 ## 💼 Experience
 
-At TableLink, I brought our Next.js and Vite apps onto one design system and supported **12 engineers** through reviews and releases. Earlier, at BINUS, I maintained the practicum database for **about 20,000 students per semester**.
+- At **TableLink**, I brought our Next.js and Vite apps onto one design system and supported **12 engineers** through reviews and releases.
+- At **Farmio**, I used GPT-3.5 to turn WhatsApp messages into food orders.
+- At **BINUS**, I maintained the practicum database for **about 20,000 students per semester**.
 
 | Role | Company | Period |
 | --- | --- | --- |
