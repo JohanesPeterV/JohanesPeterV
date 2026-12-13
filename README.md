@@ -1,22 +1,22 @@
 # Johanes Peter Vincentius
 
+Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https://knots.work).
+
 [Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
-I’m Peter. I lead engineering at [Smilie](https://smilie.io). We do corporate gifting.
+Three of us built Smilie’s in-house ERP in six months. It runs the corporate gifting business from the first quote through to delivery.
 
-Three of us built our in-house ERP in six months. We use it to quote clients, place orders with suppliers, manage stock and book deliveries.
+You usually know you need 500 shirts long before you know how many should be medium. So when every size costs the same, the client can confirm the order first and send the sizes later.
 
-A company can tell you they need 500 shirts before they can tell you how many should be medium. So if every size costs the same, we let them confirm the order and come back with the sizes later.
+At Farmio, we used GPT-3.5 to turn WhatsApp messages into food orders. These days, a screenshot in the team chat can get a bug fixed. Iris briefs a coding agent, checks the fix and replies on WhatsApp.
 
-At Farmio, I used GPT-3.5 to turn WhatsApp messages into food orders. I’m still building things on WhatsApp. This time, a teammate sends a screenshot of a bug. Iris, my assistant, briefs a coding agent, checks the fix and replies in the same chat.
-
-I built [Knots](https://knots.work) for teams to chat, sketch ideas and track work in one place. The first version took a week. Today you can assign a ticket to a coding agent just like you’d assign it to me.
+The first version of Knots took a week. It’s where teams chat, sketch ideas and track work. You can assign a ticket to a coding agent the same way you’d assign it to a teammate.
 
 ## Open source
 
 23 contributions across 19 projects, including [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118), [Sentry](https://github.com/getsentry/sentry/pull/133006) and [Playwright](https://github.com/microsoft/playwright/issues/44506).
 
-I built a GitHub watcher to send code reviews back to the agent that worked on the patch, even weeks later. It also [updates this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after a merge.
+Upstream Central routes GitHub reviews back to the agent that worked on the patch, even weeks later. It also [updates this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after a merge.
 
 <details>
 <summary>Contributions and bug reports</summary>
@@ -59,14 +59,15 @@ I built a GitHub watcher to send code reviews back to the agent that worked on t
 | Software Engineer | [Farmio](https://farmio.io) | Nov 2023 – Nov 2024 |
 | Database Administrator · Developer Intern · Teaching Assistant | [BINUS University](https://binus.ac.id) | Aug 2020 – Feb 2024 |
 
-At TableLink, I worked on a shared design system and supported 12 engineers through reviews and releases. At BINUS, I maintained the practicum database for about 20,000 students per semester.
+- TableLink · Shared design system, code reviews and releases for 12 engineers.
+- BINUS · Database administration for practical classes serving about 20,000 students per semester.
 
 </details>
 
 <details>
 <summary>Other projects and tools</summary>
 
-I built [Pomodoro Planter](https://pomoplanter.com), a focus timer that grows a garden, and [my portfolio](https://www.johanespeter.com) with Three.js and React Three Fiber.
+[Pomodoro Planter](https://pomoplanter.com) grows a garden as you focus. The [portfolio](https://www.johanespeter.com) uses Three.js and React Three Fiber for its interactive scenes.
 
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS, shadcn/ui
 - **Backend & data:** Node.js, PostgreSQL, Prisma, tRPC, Convex
