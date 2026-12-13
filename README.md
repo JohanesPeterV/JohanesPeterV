@@ -1,67 +1,25 @@
-<div align="center">
-
 # Johanes Peter Vincentius
 
-<p>
-  <strong>Lead Software Engineer at <a href="https://smilie.io">Smilie</a> · Creator of <a href="https://knots.work">Knots</a></strong>
-</p>
+[Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
-<p>
-  <a href="https://www.johanespeter.com">Website</a> ·
-  <a href="https://www.linkedin.com/in/johanes-vincentius-714b311a4">LinkedIn</a> ·
-  <a href="https://www.instagram.com/johanespeterv">Instagram</a> ·
-  <a href="https://www.johanespeter.com/cv">CV</a>
-</p>
+I’m Peter. I lead engineering at [Smilie](https://smilie.io). We do corporate gifting.
 
-</div>
+Three of us built our in-house ERP in six months. We use it to quote clients, place orders with suppliers, manage stock and book deliveries.
 
----
+A company can tell you they need 500 shirts before they can tell you how many should be medium. So if every size costs the same, we let them confirm the order and come back with the sizes later.
 
-I build the software that runs a corporate gifting business and the AI tools my team uses to ship it.
+At Farmio, I used GPT-3.5 to turn WhatsApp messages into food orders. I’m still building things on WhatsApp. This time, a teammate sends a screenshot of a bug. Iris, my assistant, briefs a coding agent, checks the fix and replies in the same chat.
 
-## Engineering at Smilie
+I built [Knots](https://knots.work) for teams to chat, sketch ideas and track work in one place. The first version took a week. Today you can assign a ticket to a coding agent just like you’d assign it to me.
 
-I decide what to build with the people who sell, source and deliver gifts. I own the architecture and lead the engineering team from design through release.
+## Open source
 
-A single order can mean pricing custom merchandise, getting artwork approved, splitting purchases across suppliers and delivering gifts to hundreds of addresses. We built the storefront and the tools that carry that order through to courier booking and reconciliation in Xero.
+23 contributions across 19 projects, including [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118), [Sentry](https://github.com/getsentry/sentry/pull/133006) and [Playwright](https://github.com/microsoft/playwright/issues/44506).
 
-By September 2026, Smilie had **230+ company accounts** and **9,000+ delivery order records**. The platform recorded **4,500+ voucher activations** from January through September that year.
+I built a GitHub watcher to send code reviews back to the agent that worked on the patch, even weeks later. It also [updates this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after a merge.
 
-A client’s logo has to stay exact. I built a workflow that places the original artwork on a product mockup at the agreed print size. An AI agent checks the draft and flags issues for staff to review before publication.
-
-## How I put coding agents to work
-
-I built the first version of [Knots](https://knots.work), a workspace for teams and AI agents, in a week. Today teams can turn a chat into a ticket, sketch together on a whiteboard and edit a working prototype live through MCP.
-
-I designed my agents around a simple rule. Bring the result back to the person who asked, wherever they asked.
-
-- **WhatsApp · Iris Central** turns a conversation and screenshots into a brief for a coding agent. Iris checks that the agent reproduced the bug and verified the fix before replying in the original chat.
-- **Knots · PeterBot** starts an agent in an isolated copy of the project when someone assigns it a ticket. The agent follows the project’s release rules and posts a link to the verified result. Reassigning the ticket revokes the bot’s access.
-- **GitHub · Upstream Central** routes reviews, failed checks and merge conflicts back to the session that produced the patch. Weeks later, the agent can still pick up with the original reproduction and tests.
-
-Upstream Central even maintains part of this page. Here’s [the fix I contributed to React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118) and [the commit that added it below](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after it merged.
-
----
-
-## 💼 Experience
-
-- At **TableLink**, I brought our Next.js and Vite apps onto one design system and supported **12 engineers** through reviews and releases.
-- At **Farmio**, I used GPT-3.5 to turn WhatsApp messages into food orders.
-- At **BINUS**, I maintained the practicum database for **about 20,000 students per semester**.
-
-| Role | Company | Period |
-| --- | --- | --- |
-| Lead Software Engineer | [Smilie](https://smilie.io) | Sep 2025 – Present |
-| Senior Software Engineer | [TableLink](https://table.link) | Feb – Sep 2025 |
-| Software Engineer | [Farmio](https://farmio.io) | Nov 2023 – Nov 2024 |
-| Database Administrator · Developer Intern · Teaching Assistant | [BINUS University](https://binus.ac.id) | Aug 2020 – Feb 2024 |
-
----
-
-## 🌍 Open Source Highlights
-
-23 contributions across 19 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
-and Inquirer.js. Newest first.
+<details>
+<summary>Contributions and bug reports</summary>
 
 | Project | Contribution | Status |
 | --- | --- | --- |
@@ -89,9 +47,26 @@ and Inquirer.js. Newest first.
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #47365](https://github.com/pingdotgg/t3code/issues/47365) + [#47366](https://github.com/pingdotgg/t3code/pull/47366) | A file downloaded in T3 Code's desktop browser could go missing from Downloads. Cleanup now waits until the copy to Downloads finishes. | ✅ Reported & fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #46745](https://github.com/pingdotgg/t3code/pull/46745) | Settling a delegated task you had open landed on an empty new thread. It now opens the next thread in the sidebar, like settling any other thread. | ✅ Fix merged |
 
----
+</details>
 
-## 🛠️ Tech Stack
+<details>
+<summary>Experience</summary>
+
+| Role | Company | Period |
+| --- | --- | --- |
+| Lead Software Engineer | [Smilie](https://smilie.io) | Sep 2025 – Present |
+| Senior Software Engineer | [TableLink](https://table.link) | Feb – Sep 2025 |
+| Software Engineer | [Farmio](https://farmio.io) | Nov 2023 – Nov 2024 |
+| Database Administrator · Developer Intern · Teaching Assistant | [BINUS University](https://binus.ac.id) | Aug 2020 – Feb 2024 |
+
+At TableLink, I worked on a shared design system and supported 12 engineers through reviews and releases. At BINUS, I maintained the practicum database for about 20,000 students per semester.
+
+</details>
+
+<details>
+<summary>Other projects and tools</summary>
+
+I built [Pomodoro Planter](https://pomoplanter.com), a focus timer that grows a garden, and [my portfolio](https://www.johanespeter.com) with Three.js and React Three Fiber.
 
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS, shadcn/ui
 - **Backend & data:** Node.js, PostgreSQL, Prisma, tRPC, Convex
@@ -99,17 +74,4 @@ and Inquirer.js. Newest first.
 - **3D & interaction:** Three.js, React Three Fiber
 - **Desktop:** Electron
 
----
-
-## 🌱 Other projects
-
-- **[Pomodoro Planter](https://pomoplanter.com)** turns focus sessions into a growing garden, with saved progress and timers that stay in sync across devices.
-- **[Portfolio](https://www.johanespeter.com)** shows my work through interactive 3D scenes I built with Three.js and React Three Fiber.
-
----
-
-<div align="center">
-
-Have something in mind? Say hello on [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4).
-
-</div>
+</details>
