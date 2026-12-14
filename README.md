@@ -70,11 +70,12 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-26 contributions across 20 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+27 contributions across 21 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/lucide.png" width="20" height="20" alt="">&nbsp; [Lucide #5421](https://github.com/lucide-icons/lucide/pull/5421) | `createIcons` hid an icon from screen readers when its label was passed through `attrs`. Icons labelled that way are now announced, and decorative icons stay hidden. | ✅ Fix merged |
 | <img src="assets/icons/react-day-picker.png" width="20" height="20" alt="">&nbsp; [React DayPicker #3046](https://github.com/gpbl/react-day-picker/pull/3046) | In a broadcast calendar, Home and End jumped to the start and end of the month. They now move to the first and last visible days of the current week. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2593](https://github.com/webpro-nl/knip/pull/2593) | Knip flagged Capacitor packages and plugins as unused when the Android or iOS project was in a custom folder. It now checks the folders set in `android.path` and `ios.path`. | ✅ Fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #54659](https://github.com/pingdotgg/t3code/pull/54659) | Running `t3 project remove .` in a folder whose name ended in a space could remove the wrong project. The CLI now keeps trailing spaces when matching folder names. | ✅ Fix merged |
