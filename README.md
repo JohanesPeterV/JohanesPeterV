@@ -70,11 +70,12 @@ Planter, and create interactive 3D experiences with Three.js and React Three Fib
 
 ## 🌍 Open Source Highlights
 
-27 contributions across 21 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
+28 contributions across 22 projects, including nvm, T3 Code, Playwright, Mongoose, Sentry
 and Inquirer.js. Newest first.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/tanstack.png" width="20" height="20" alt="">&nbsp; [TanStack Virtual #1444](https://github.com/TanStack/virtual/issues/1444) + [#1445](https://github.com/TanStack/virtual/pull/1445) | In a layout with columns, `scrollToIndex` on the last item in a shorter column scrolled past it and left it out of view. It now stops where that item is visible. | ✅ Reported & fix merged |
 | <img src="assets/icons/lucide.png" width="20" height="20" alt="">&nbsp; [Lucide #5421](https://github.com/lucide-icons/lucide/pull/5421) | `createIcons` hid an icon from screen readers when its label was passed through `attrs`. Icons labelled that way are now announced, and decorative icons stay hidden. | ✅ Fix merged |
 | <img src="assets/icons/react-day-picker.png" width="20" height="20" alt="">&nbsp; [React DayPicker #3046](https://github.com/gpbl/react-day-picker/pull/3046) | In a broadcast calendar, Home and End jumped to the start and end of the month. They now move to the first and last visible days of the current week. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2593](https://github.com/webpro-nl/knip/pull/2593) | Knip flagged Capacitor packages and plugins as unused when the Android or iOS project was in a custom folder. It now checks the folders set in `android.path` and `ios.path`. | ✅ Fix merged |
