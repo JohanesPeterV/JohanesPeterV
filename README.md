@@ -4,19 +4,17 @@ Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https:
 
 [Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
-Led the development of Smilie’s storefront and in-house ERP. A single corporate gift order can involve several suppliers and hundreds of delivery addresses.
+A corporate gift order at [Smilie](https://smilie.io) can mean several suppliers and hundreds of delivery addresses. The storefront clients order from and the ERP behind it are both built in-house, and they carry that order from the first quote to supplier orders, courier bookings and the invoice in Xero.
 
-By September 2026, the platform had 230+ company accounts and over 9,000 delivery orders on record.
+When something breaks, a teammate sends a screenshot on WhatsApp. A coding agent reproduces the bug and fixes it. Iris, the team's assistant, checks the fix and replies in the same chat.
 
-A teammate can report a bug by sending a screenshot to Iris on WhatsApp. Iris asks a coding agent to reproduce it, checks the fix and replies in the same chat.
-
-[Knots](https://knots.work) brings team discussions, sketches and tickets together. The first version took a week. Today you can assign a ticket to a coding agent the same way you’d assign it to a teammate.
+[Knots](https://knots.work) keeps a team's chat, sketches and tickets in one place, and a ticket can go to a coding agent the same way it goes to a teammate. The first version took a week.
 
 ## Open source
 
-23 contributions across 19 projects, including [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118), [Sentry](https://github.com/getsentry/sentry/pull/133006) and [Playwright](https://github.com/microsoft/playwright/issues/44506).
+In T3 Code, a file downloaded in the built-in browser could reach the AI agent but never show up in Downloads. On a Mac, 47 of 50 downloads went missing. After [the fix](https://github.com/pingdotgg/t3code/pull/47366), all 50 came through.
 
-Upstream Central routes GitHub reviews back to the agent that worked on the patch, even weeks later. It also [updates this README](https://github.com/JohanesPeterV/JohanesPeterV/commit/38a4b48b55e752e74dfa696f6743c5f0baa46329) after a merge.
+That's one of 23 contributions across 19 projects, including [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118), [Sentry](https://github.com/getsentry/sentry/pull/133006) and [Playwright](https://github.com/microsoft/playwright/issues/44506).
 
 <details>
 <summary>Contributions and bug reports</summary>
