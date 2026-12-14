@@ -4,20 +4,16 @@ Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https:
 
 [Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
-A corporate gift order at [Smilie](https://smilie.io) can mean several suppliers and hundreds of delivery addresses. The storefront clients order from and the ERP behind it are both built in-house, and they carry that order from the first quote to supplier orders, courier bookings and the invoice in Xero.
+## Building
 
-When something breaks, a teammate sends a screenshot on WhatsApp. A coding agent reproduces the bug and fixes it. Iris, the team's assistant, checks the fix and replies in the same chat.
-
-[Knots](https://knots.work) keeps a team's chat, sketches and tickets in one place, and a ticket can go to a coding agent the same way it goes to a teammate. The first version took a week.
+- **[Smilie](https://smilie.io)**: storefront and ERP for corporate gifting in one Turborepo. Quotes, supplier POs, SPX courier booking and Xero invoicing, split into layered modules with enforced import rules. Next.js, tRPC, Prisma, Postgres.
+- **Smilie MCP**: staff build merchandise quotes, edit the catalogue and draft print proofs from their own AI agent.
+- **[Knots](https://knots.work)**: chat, whiteboards and tickets for teams and their coding agents. Assign a ticket to an agent and its PR links back to the ticket. Next.js, Convex, MCP.
+- **Iris**: send a bug screenshot on WhatsApp, a coding agent reproduces and fixes it, and Iris checks the fix before replying in the same chat.
 
 ## Open source
 
-In T3 Code, a file downloaded in the built-in browser could reach the AI agent but never show up in Downloads. On a Mac, 47 of 50 downloads went missing. After [the fix](https://github.com/pingdotgg/t3code/pull/47366), all 50 came through.
-
-That's one of 23 contributions across 19 projects, including [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14118), [Sentry](https://github.com/getsentry/sentry/pull/133006) and [Playwright](https://github.com/microsoft/playwright/issues/44506).
-
-<details>
-<summary>Contributions and bug reports</summary>
+23 contributions across 19 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
@@ -44,8 +40,6 @@ That's one of 23 contributions across 19 projects, including [React Hook Form](h
 | <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1093](https://github.com/convex/convex-helpers/pull/1093) | `ts-api-spec` and `open-api-spec` wrote broken specs when a string literal held a quote, backslash or newline. Literals are now escaped. | ✅ Fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #47365](https://github.com/pingdotgg/t3code/issues/47365) + [#47366](https://github.com/pingdotgg/t3code/pull/47366) | A file downloaded in T3 Code's desktop browser could go missing from Downloads. Cleanup now waits until the copy to Downloads finishes. | ✅ Reported & fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #46745](https://github.com/pingdotgg/t3code/pull/46745) | Settling a delegated task you had open landed on an empty new thread. It now opens the next thread in the sidebar, like settling any other thread. | ✅ Fix merged |
-
-</details>
 
 <details>
 <summary>Experience</summary>
