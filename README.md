@@ -1,6 +1,6 @@
 # Johanes Peter Vincentius
 
-Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https://knots.work).
+Lead Software Engineer at [Smilie](https://smilie.io).
 
 [Website](https://www.johanespeter.com) · [LinkedIn](https://www.linkedin.com/in/johanes-vincentius-714b311a4) · [CV](https://www.johanespeter.com/cv) · [Instagram](https://www.instagram.com/johanespeterv)
 
