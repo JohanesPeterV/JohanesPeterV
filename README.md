@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io). Creator of [Knots](https:
 
 ## Open source
 
-30 contributions across 23 projects.
+31 contributions across 24 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/marked.png" width="20" height="20" alt="">&nbsp; [Marked #4384](https://github.com/markedjs/marked/pull/4384) | Changing link text in `walkTokens` worked on regular links but left autolinks like `<help@example.com>` showing the address, and the docs never said why. The docs now show how to change the text of both kinds of link. | ✅ Fix merged |
 | <img src="assets/icons/puppeteer.png" width="20" height="20" alt="">&nbsp; [Puppeteer #15974](https://github.com/puppeteer/puppeteer/issues/15974) + [#15975](https://github.com/puppeteer/puppeteer/pull/15975) | After downloading Firefox for macOS or Windows without unpacking it, `getInstalledBrowsers()` threw for the whole browser cache. It now skips downloaded installers and lists the installed browsers. | ✅ Reported & fix merged |
 | <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [convex-helpers #1106](https://github.com/convex/convex-helpers/pull/1106) | `validate(v.commitTs(), "yesterday")` returned `true`, so any string passed as a commit timestamp. Commit timestamps now accept only a `bigint` or a pending placeholder. | ✅ Fix merged |
 | <img src="assets/icons/tanstack.png" width="20" height="20" alt="">&nbsp; [TanStack Virtual #1444](https://github.com/TanStack/virtual/issues/1444) + [#1445](https://github.com/TanStack/virtual/pull/1445) | In a layout with columns, `scrollToIndex` on the last item in a shorter column scrolled past it and left it out of view. It now stops where that item is visible. | ✅ Reported & fix merged |
