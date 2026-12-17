@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-35 contributions across 26 projects.
+36 contributions across 27 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/autoprefixer.png" width="20" height="20" alt="">&nbsp; [Autoprefixer #1581](https://github.com/postcss/autoprefixer/pull/1581) | With several background layers such as `background-clip: text, border-box`, Autoprefixer added no `-webkit-background-clip`, so older Chrome painted the gradient over the whole box instead of the text. It now adds the prefix whenever one of the layers is `text`. | ✅ Fix merged |
 | <img src="assets/icons/sentry.png" width="20" height="20" alt="">&nbsp; [Sentry JS #27406](https://github.com/getsentry/sentry-javascript/issues/27406) | In a Cloudflare Durable Object wrapped by Sentry, `setAlarm()` saved a hidden Sentry entry, so `storage.list()` returned it next to the app's own data. The maintainer fixed it after the report, and lists now show only the app's entries. | ✅ Reported · [Fixed upstream](https://github.com/getsentry/sentry-javascript/pull/27420) |
 | <img src="assets/icons/chai.png" width="20" height="20" alt="">&nbsp; [Chai #1909](https://github.com/chaijs/chai/issues/1909) | `.include` skipped symbol keys in the expected object, so `expect({}).to.include({ [sym]: 1 })` passed. The maintainer fixed it after the report, and `.include` now checks symbol keys too. | ✅ Reported · [Fixed upstream](https://github.com/chaijs/chai/pull/1910) |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2608](https://github.com/webpro-nl/knip/pull/2608) | Knip ignored a `root` set on a Lefthook group, so tools its jobs ran from a subfolder showed as unlisted or unused. Jobs in a group now run from the group's `root` unless they set their own. | ✅ Fix merged |
