@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-33 contributions across 25 projects.
+34 contributions across 26 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/chai.png" width="20" height="20" alt="">&nbsp; [Chai #1909](https://github.com/chaijs/chai/issues/1909) | `.include` skipped symbol keys in the expected object, so `expect({}).to.include({ [sym]: 1 })` passed. The maintainer fixed it after the report, and `.include` now checks symbol keys too. | ✅ Reported · [Fixed upstream](https://github.com/chaijs/chai/pull/1910) |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2608](https://github.com/webpro-nl/knip/pull/2608) | Knip ignored a `root` set on a Lefthook group, so tools its jobs ran from a subfolder showed as unlisted or unused. Jobs in a group now run from the group's `root` unless they set their own. | ✅ Fix merged |
 | <img src="assets/icons/convex.png" width="20" height="20" alt="">&nbsp; [Convex #676](https://github.com/convex/convex-backend/pull/676) | `npx convex data` printed no rows and failed once `--limit` reached 8,192 on a big table, or 32,000 on any table. It now reads big limits in pages and returns every row asked for. | ✅ Fix merged |
 | <img src="assets/icons/marked.png" width="20" height="20" alt="">&nbsp; [Marked #4384](https://github.com/markedjs/marked/pull/4384) | Changing link text in `walkTokens` worked on regular links but left autolinks like `<help@example.com>` showing the address, and the docs never said why. The docs now show how to change the text of both kinds of link. | ✅ Fix merged |
