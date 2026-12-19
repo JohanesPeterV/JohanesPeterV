@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-37 contributions across 28 projects.
+38 contributions across 28 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/konva.png" width="20" height="20" alt="">&nbsp; [Konva #2101](https://github.com/konvajs/konva/pull/2101) | Tweening a node's `position` or `size`, as in `rect.to({ position: { x: 100, y: 50 } })`, left it where it was at its old size. The tween now moves and resizes the node. | ✅ Fix merged |
 | <img src="assets/icons/lima.png" width="20" height="20" alt="">&nbsp; [Lima #6007](https://github.com/lima-vm/lima/issues/6007) | `limactl list --json` failed with "token too long" once one instance's provisioning script made its JSON longer than 64 KiB, so no instance was listed. A contributor fixed it after the report, and the list now prints every instance. | ✅ Reported · [Fixed upstream](https://github.com/lima-vm/lima/pull/6008) |
 | <img src="assets/icons/autoprefixer.png" width="20" height="20" alt="">&nbsp; [Autoprefixer #1581](https://github.com/postcss/autoprefixer/pull/1581) | With several background layers such as `background-clip: text, border-box`, Autoprefixer added no `-webkit-background-clip`, so older Chrome painted the gradient over the whole box instead of the text. It now adds the prefix whenever one of the layers is `text`. | ✅ Fix merged |
 | <img src="assets/icons/sentry.png" width="20" height="20" alt="">&nbsp; [Sentry JS #27406](https://github.com/getsentry/sentry-javascript/issues/27406) | In a Cloudflare Durable Object wrapped by Sentry, `setAlarm()` saved a hidden Sentry entry, so `storage.list()` returned it next to the app's own data. The maintainer fixed it after the report, and lists now show only the app's entries. | ✅ Reported · [Fixed upstream](https://github.com/getsentry/sentry-javascript/pull/27420) |
