@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-39 contributions across 29 projects.
+40 contributions across 30 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/eslint.png" width="20" height="20" alt="">&nbsp; [ESLint #21689](https://github.com/eslint/eslint/issues/21689) + [#21694](https://github.com/eslint/eslint/pull/21694) | With `no-unneeded-ternary`, `eslint --fix` turned `x ? true : false` into `x` and deleted any comments on the `true` and `false` branches. A ternary with a comment inside is now still reported but left as written, so the comment stays. | ✅ Reported & fix merged |
 | <img src="assets/icons/turborepo.png" width="20" height="20" alt="">&nbsp; [Turborepo #15573](https://github.com/vercel/turborepo/pull/15573) | Turborepo's ESLint rule `no-undeclared-env-vars` flagged code that only sets or deletes a variable, like `process.env.TZ = "UTC"`, as an undeclared dependency, so projects switched the rule off on those lines. Writes and deletes now pass, and reads are still checked. | ✅ Fix merged |
 | <img src="assets/icons/konva.png" width="20" height="20" alt="">&nbsp; [Konva #2101](https://github.com/konvajs/konva/pull/2101) | Tweening a node's `position` or `size`, as in `rect.to({ position: { x: 100, y: 50 } })`, left it where it was at its old size. The tween now moves and resizes the node. | ✅ Fix merged |
 | <img src="assets/icons/lima.png" width="20" height="20" alt="">&nbsp; [Lima #6007](https://github.com/lima-vm/lima/issues/6007) | `limactl list --json` failed with "token too long" once one instance's provisioning script made its JSON longer than 64 KiB, so no instance was listed. A contributor fixed it after the report, and the list now prints every instance. | ✅ Reported · [Fixed upstream](https://github.com/lima-vm/lima/pull/6008) |
