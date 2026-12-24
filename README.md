@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-41 contributions across 31 projects.
+42 contributions across 32 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/rspack.png" width="20" height="20" alt="">&nbsp; [Rspack #17078](https://github.com/web-infra-dev/rspack/issues/17078) + [#17079](https://github.com/web-infra-dev/rspack/pull/17079) | Closing a watcher before its first build started still ran that build, wrote the bundle and called the build callback after the close callback. Closing it before the first build now skips that build. | ✅ Reported & fix merged |
 | <img src="assets/icons/mantine.png" width="20" height="20" alt="">&nbsp; [Mantine #9525](https://github.com/mantinedev/mantine/pull/9525) | `useFetch(url, { signal })` ignored the caller's `AbortSignal`, so aborting it didn't cancel the request and the canceled response still showed up in `data`. Aborting the caller's signal now cancels the request, and the hook's own `abort()` still works. | ✅ Fix merged |
 | <img src="assets/icons/eslint.png" width="20" height="20" alt="">&nbsp; [ESLint #21689](https://github.com/eslint/eslint/issues/21689) + [#21694](https://github.com/eslint/eslint/pull/21694) | With `no-unneeded-ternary`, `eslint --fix` turned `x ? true : false` into `x` and deleted any comments on the `true` and `false` branches. A ternary with a comment inside is now still reported but left as written, so the comment stays. | ✅ Reported & fix merged |
 | <img src="assets/icons/turborepo.png" width="20" height="20" alt="">&nbsp; [Turborepo #15573](https://github.com/vercel/turborepo/pull/15573) | Turborepo's ESLint rule `no-undeclared-env-vars` flagged code that only sets or deletes a variable, like `process.env.TZ = "UTC"`, as an undeclared dependency, so projects switched the rule off on those lines. Writes and deletes now pass, and reads are still checked. | ✅ Fix merged |
