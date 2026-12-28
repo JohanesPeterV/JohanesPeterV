@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-43 contributions across 32 projects.
+44 contributions across 33 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/tanstack.png" width="20" height="20" alt="">&nbsp; [TanStack Query #12835](https://github.com/TanStack/query/pull/12835) | If a query was updated while `restoreQueries` was still reading storage, the older saved copy overwrote the update, so an order set to `Shipped` went back to `Processing`. The restore now keeps the cached data unless the saved copy is newer. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2714](https://github.com/webpro-nl/knip/pull/2714) | On Next.js 13.4 to 15.5, Knip ignored Turbopack settings under `experimental.turbo`, so a loader like `@svgr/webpack` showed as an unused dependency and an alias target like react-pdf's `empty-module.ts` as an unused file. Knip now reads those loaders and aliases the way Next.js does. | ✅ Fix merged |
 | <img src="assets/icons/rspack.png" width="20" height="20" alt="">&nbsp; [Rspack #17078](https://github.com/web-infra-dev/rspack/issues/17078) + [#17079](https://github.com/web-infra-dev/rspack/pull/17079) | Closing a watcher before its first build started still ran that build, wrote the bundle and called the build callback after the close callback. Closing it before the first build now skips that build. | ✅ Reported & fix merged |
 | <img src="assets/icons/mantine.png" width="20" height="20" alt="">&nbsp; [Mantine #9525](https://github.com/mantinedev/mantine/pull/9525) | `useFetch(url, { signal })` ignored the caller's `AbortSignal`, so aborting it didn't cancel the request and the canceled response still showed up in `data`. Aborting the caller's signal now cancels the request, and the hook's own `abort()` still works. | ✅ Fix merged |
