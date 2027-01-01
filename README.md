@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-47 contributions across 35 projects.
+48 contributions across 35 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #70665](https://github.com/pingdotgg/t3code/pull/70665) | The command palette shows a shortcut on Settle thread (⇧⌘S) and Pin thread (⇧⌘P), but pressing it while the palette was open did nothing. The shortcut now runs the action it is shown on. | ✅ Fix merged |
 | <img src="assets/icons/miller.png" width="20" height="20" alt="">&nbsp; [Miller #2536](https://github.com/johnkerl/miller/pull/2536) | `mlr describe` included blank cells and JSON nulls when finding a column's `min` and `max`, so one blank cell in a number column left its `max` empty. It now skips them, so `max` is the largest number, and still counts them in `null_count`. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2829](https://github.com/webpro-nl/knip/pull/2829) | Knip reported the macOS commands `sips`, `iconutil` and `spctl` as unlisted binaries, so projects that build icons or check signing for a Mac app failed the check. Knip now treats them as system commands, and packaging scripts can call them without an `ignoreBinaries` entry. | ✅ Fix merged |
 | <img src="assets/icons/tree-sitter.png" width="20" height="20" alt="">&nbsp; [tree-sitter-sql #439](https://github.com/DerekStride/tree-sitter-sql/pull/439) | `ALTER COLUMN "role" TYPE "Role_new" USING (...)`, which Prisma writes whenever an enum value is removed, failed to parse: the `USING` clause came out as an error node, so editors that use this grammar, like Zed, lost its highlighting. The parser now accepts `USING` after the new type, and statements without it parse as before. | ✅ Fix merged |
