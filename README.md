@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-45 contributions across 34 projects.
+46 contributions across 34 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2829](https://github.com/webpro-nl/knip/pull/2829) | Knip reported the macOS commands `sips`, `iconutil` and `spctl` as unlisted binaries, so projects that build icons or check signing for a Mac app failed the check. Knip now treats them as system commands, and packaging scripts can call them without an `ignoreBinaries` entry. | ✅ Fix merged |
 | <img src="assets/icons/tree-sitter.png" width="20" height="20" alt="">&nbsp; [tree-sitter-sql #439](https://github.com/DerekStride/tree-sitter-sql/pull/439) | `ALTER COLUMN "role" TYPE "Role_new" USING (...)`, which Prisma writes whenever an enum value is removed, failed to parse: the `USING` clause came out as an error node, so editors that use this grammar, like Zed, lost its highlighting. The parser now accepts `USING` after the new type, and statements without it parse as before. | ✅ Fix merged |
 | <img src="assets/icons/tanstack.png" width="20" height="20" alt="">&nbsp; [TanStack Query #12835](https://github.com/TanStack/query/pull/12835) | If a query was updated while `restoreQueries` was still reading storage, the older saved copy overwrote the update, so an order set to `Shipped` went back to `Processing`. The restore now keeps the cached data unless the saved copy is newer. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2714](https://github.com/webpro-nl/knip/pull/2714) | On Next.js 13.4 to 15.5, Knip ignored Turbopack settings under `experimental.turbo`, so a loader like `@svgr/webpack` showed as an unused dependency and an alias target like react-pdf's `empty-module.ts` as an unused file. Knip now reads those loaders and aliases the way Next.js does. | ✅ Fix merged |
