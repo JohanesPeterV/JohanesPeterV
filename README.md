@@ -13,10 +13,11 @@ Lead Software Engineer at [Smilie](https://smilie.io).
 
 ## Open source
 
-48 contributions across 35 projects.
+49 contributions across 35 projects.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
+| <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2842](https://github.com/webpro-nl/knip/pull/2842) | Knip reported a hand-written declaration file such as `slugify.d.mts` as unused when tsconfig `include` didn't list it, even though TypeScript reads it for `slugify.mjs`, and `--fix --allow-remove-files` deleted it. Knip now leaves a declaration file alone when the JavaScript file it types is used. | ✅ Fix merged |
 | <img src="assets/icons/t3code.png" width="20" height="20" alt="">&nbsp; [T3 Code #70665](https://github.com/pingdotgg/t3code/pull/70665) | The command palette shows a shortcut on Settle thread (⇧⌘S) and Pin thread (⇧⌘P), but pressing it while the palette was open did nothing. The shortcut now runs the action it is shown on. | ✅ Fix merged |
 | <img src="assets/icons/miller.png" width="20" height="20" alt="">&nbsp; [Miller #2536](https://github.com/johnkerl/miller/pull/2536) | `mlr describe` included blank cells and JSON nulls when finding a column's `min` and `max`, so one blank cell in a number column left its `max` empty. It now skips them, so `max` is the largest number, and still counts them in `null_count`. | ✅ Fix merged |
 | <img src="assets/icons/knip.png" width="20" height="20" alt="">&nbsp; [Knip #2829](https://github.com/webpro-nl/knip/pull/2829) | Knip reported the macOS commands `sips`, `iconutil` and `spctl` as unlisted binaries, so projects that build icons or check signing for a Mac app failed the check. Knip now treats them as system commands, and packaging scripts can call them without an `ignoreBinaries` entry. | ✅ Fix merged |
